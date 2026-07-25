@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R. Carr Plumbing — Safety Harbor, Clearwater &amp; North Pinellas | Trusted for Decades</title>
+
+<!-- DEMO: remove noindex when site goes live -->
+<meta name="robots" content="noindex">
+
+<meta name="description" content="R. Carr Plumbing has quietly served Safety Harbor and North Pinellas for decades — reliable, on time, and fairly priced. Repairs, tough diagnoses, under-slab leaks and everyday residential plumbing. Call (727) 725-1687.">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="R. Carr Plumbing — the plumber Safety Harbor has trusted for decades">
+<meta property="og:description" content="Reliable, on time, fairly priced. Repairs, difficult diagnoses, under-slab leaks and everyday residential plumbing across Safety Harbor, Clearwater &amp; North Pinellas. 4.5★ · 102 Google reviews.">
+<meta property="og:url" content="https://wilsonramstead.github.io/r-carr-plumbing/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1553265381-674034b34554?w=1200&q=70&auto=format&fit=crop">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="R. Carr Plumbing — trusted across Safety Harbor for decades">
+<meta name="twitter:description" content="Reliable, on time, fairly priced. 4.5★ · 102 Google reviews. Call (727) 725-1687.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1553265381-674034b34554?w=1200&q=70&auto=format&fit=crop">
+
+<meta name="theme-color" content="#2a2119">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Faustina:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --bone:#f5f1ea;
+    --paper:#fbf9f5;
+    --limestone:#ece4d8;
+    --line:#ded5c6;
+    --line-soft:#e7ded1;
+    --ink:#2a2119;
+    --ink-2:#1d1710;
+    --walnut:#3a2f24;
+    --slate:#2f5064;
+    --slate-deep:#233f4f;
+    --slate-tint:#e6edf0;
+    --gold:#a8792f;
+    --muted:#6b6053;
+    --muted-2:#857a6b;
+    --on-dark:#e9e1d3;
+    --on-dark-mut:#b3a794;
+    --maxw:1140px;
+    --radius:4px;
+  }
+
+  *{box-sizing:border-box}
+  html,body{overflow-x:clip;}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bone);
+    color:var(--ink);
+    font-family:"Sarabun",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    font-size:17px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  h1,h2,h3,h4{
+    font-family:"Faustina",Georgia,"Times New Roman",serif;
+    font-weight:600;
+    line-height:1.12;
+    margin:0;
+    letter-spacing:-0.01em;
+    overflow-wrap:break-word;
+  }
+  p{margin:0 0 1rem}
+  a{color:var(--slate);text-decoration:none}
+  img{max-width:100%;display:block}
+
+  .wrap{max-width:var(--maxw);margin:0 auto;padding-left:22px;padding-right:22px}
+  .eyebrow{
+    font-family:"Sarabun",sans-serif;
+    font-weight:600;
+    text-transform:uppercase;
+    letter-spacing:.18em;
+    font-size:.72rem;
+    color:var(--slate);
+    margin:0 0 .9rem;
+    display:flex;align-items:center;gap:.6rem;
+  }
+  .eyebrow::before{content:"";width:26px;height:1px;background:var(--gold);display:inline-block;flex:0 0 auto}
+  .eyebrow.center{justify-content:center}
+
+  /* ---------- buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.55rem;
+    font-family:"Sarabun",sans-serif;font-weight:600;font-size:1rem;
+    padding:.85rem 1.4rem;border-radius:var(--radius);
+    border:1px solid transparent;cursor:pointer;
+    transition:background .18s ease,color .18s ease,border-color .18s ease,transform .05s ease;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn-primary{background:var(--slate);color:#fff;border-color:var(--slate)}
+  .btn-primary:hover{background:var(--slate-deep);border-color:var(--slate-deep)}
+  .btn-outline{background:transparent;color:var(--ink);border-color:var(--line)}
+  .btn-outline:hover{border-color:var(--slate);color:var(--slate)}
+  .btn-light{background:var(--bone);color:var(--ink);border-color:var(--bone)}
+  .btn-light:hover{background:#fff;border-color:#fff}
+  .btn-ghost-dark{background:transparent;color:var(--on-dark);border-color:rgba(233,225,211,.32)}
+  .btn-ghost-dark:hover{border-color:var(--on-dark);color:#fff}
+  .btn svg{width:18px;height:18px;flex:0 0 auto}
+
+  /* ---------- header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(245,241,234,.92);
+    backdrop-filter:saturate(1.1) blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:12px;padding-bottom:12px;min-width:0}
+  .brand{display:flex;align-items:center;gap:12px;min-width:0}
+  .mark{
+    flex:0 0 auto;width:42px;height:42px;border-radius:50%;
+    background:var(--ink);color:var(--bone);
+    display:flex;align-items:center;justify-content:center;
+    font-family:"Faustina",serif;font-weight:700;font-size:1.15rem;letter-spacing:-.02em;
+    border:1px solid var(--walnut);
+  }
+  .brand-txt{min-width:0}
+  .brand-name{
+    font-family:"Faustina",serif;font-weight:700;font-size:1.16rem;line-height:1.05;color:var(--ink);
+    white-space:normal;
+  }
+  .brand-sub{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted-2);font-weight:600;margin-top:2px}
+  .header-cta{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+  .header-phone{font-family:"Faustina",serif;font-weight:600;font-size:1.05rem;color:var(--ink);white-space:nowrap}
+  .header-phone span{display:block;font-family:"Sarabun",sans-serif;font-weight:600;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--slate)}
+  .header-phone-link{display:none}
+
+  /* ---------- hero ---------- */
+  .hero{padding-top:64px;padding-bottom:64px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+  .hero-grid>div{min-width:0}
+  h1{font-size:clamp(2.35rem,5.4vw,3.75rem);letter-spacing:-.02em}
+  h1 em{font-style:italic;color:var(--slate);font-weight:600}
+  .hero-lead{font-size:1.18rem;color:var(--walnut);max-width:34ch;margin-top:1.3rem}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:1.8rem}
+  .hero-rating{
+    display:flex;align-items:center;gap:14px;margin-top:1.9rem;padding-top:1.5rem;
+    border-top:1px solid var(--line);
+  }
+  .stars{display:inline-flex;gap:2px;flex:0 0 auto}
+  .stars svg{width:19px;height:19px}
+  .rating-txt{font-size:.95rem;color:var(--muted)}
+  .rating-txt b{color:var(--ink);font-weight:700}
+
+  .hero-figure{position:relative}
+  .hero-figure img{
+    width:100%;height:100%;max-height:520px;object-fit:cover;border-radius:6px;
+    border:1px solid var(--line);
+  }
+  .hero-badge{
+    position:absolute;left:-18px;bottom:26px;
+    background:var(--ink);color:var(--on-dark);
+    padding:14px 20px;border-radius:5px;border:1px solid var(--walnut);
+    box-shadow:0 18px 40px -22px rgba(29,23,16,.7);
+    max-width:220px;
+  }
+  .hero-badge .yr{font-family:"Faustina",serif;font-weight:700;font-size:2rem;color:#fff;line-height:1}
+  .hero-badge .yr small{font-size:1rem;color:var(--gold);font-weight:600}
+  .hero-badge p{margin:.35rem 0 0;font-size:.82rem;line-height:1.4;color:var(--on-dark-mut)}
+
+  /* ---------- trust strip ---------- */
+  .strip{background:var(--ink);color:var(--on-dark)}
+  .strip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding-top:34px;padding-bottom:34px}
+  .strip-grid>div{min-width:0;text-align:center;padding:0 8px}
+  .strip-grid>div+div{border-left:1px solid rgba(233,225,211,.14)}
+  .strip .num{font-family:"Faustina",serif;font-weight:700;font-size:1.9rem;color:#fff;line-height:1;letter-spacing:-.01em}
+  .strip .num i{font-style:normal;color:var(--gold)}
+  .strip .lbl{font-size:.8rem;color:var(--on-dark-mut);margin-top:.5rem;letter-spacing:.02em}
+
+  /* ---------- sections ---------- */
+  section{padding-top:78px;padding-bottom:78px}
+  .sec-head{max-width:640px;margin-bottom:44px}
+  .sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+  h2{font-size:clamp(1.9rem,3.6vw,2.7rem)}
+  .sec-head p{margin-top:1rem;color:var(--muted);font-size:1.08rem}
+
+  /* services */
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+  .svc{background:var(--paper);padding:32px 28px;min-width:0}
+  .svc:hover{background:#fff}
+  .svc-ico{width:40px;height:40px;color:var(--slate);margin-bottom:16px}
+  .svc-ico svg{width:100%;height:100%}
+  .svc h3{font-size:1.28rem;margin-bottom:.5rem}
+  .svc p{margin:0;color:var(--muted);font-size:.98rem;line-height:1.55}
+
+  /* heritage / about */
+  .about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;align-items:center}
+  .about-grid>div{min-width:0}
+  .about-fig img{width:100%;height:100%;max-height:480px;object-fit:cover;border-radius:6px;border:1px solid var(--line)}
+  .about-copy h2{margin-bottom:1.1rem}
+  .about-copy p{color:var(--walnut)}
+  .quote-inline{
+    border-left:3px solid var(--gold);padding:.4rem 0 .4rem 1.2rem;margin:1.6rem 0;
+    font-family:"Faustina",serif;font-style:italic;font-size:1.22rem;color:var(--ink);line-height:1.4;
+  }
+  .quote-inline cite{display:block;font-family:"Sarabun",sans-serif;font-style:normal;font-size:.85rem;color:var(--muted-2);margin-top:.6rem;letter-spacing:.04em;font-weight:600}
+
+  /* urgent dark band */
+  .band{
+    position:relative;color:var(--on-dark);
+    background:linear-gradient(180deg,rgba(20,16,11,.82),rgba(20,16,11,.9)),
+      url("https://images.unsplash.com/photo-1584774354932-62ceb99e6053?w=1600&q=60&auto=format&fit=crop") center/cover no-repeat;
+  }
+  .band .wrap{position:relative;z-index:1}
+  .band-inner{max-width:720px}
+  .band h2{color:#fff}
+  .band .eyebrow{color:var(--gold)}
+  .band .eyebrow::before{background:var(--gold)}
+  .band p{color:var(--on-dark-mut);font-size:1.1rem;margin-top:1rem}
+  .band-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:1.9rem}
+
+  /* work gallery */
+  .work-note{font-size:.86rem;color:var(--muted-2);margin-top:.9rem;font-style:italic}
+  .work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:8px}
+  .work-card{min-width:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--paper)}
+  .work-card figure{margin:0;position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--limestone)}
+  .work-card img{width:100%;height:100%;object-fit:cover}
+  .work-card figcaption{padding:18px 20px}
+  .work-card h3{font-size:1.14rem;margin-bottom:.25rem}
+  .work-card p{margin:0;font-size:.92rem;color:var(--muted)}
+  .placeholder-tag{
+    position:absolute;top:12px;left:12px;z-index:2;
+    background:rgba(29,23,16,.82);color:var(--on-dark);
+    font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;
+    padding:5px 9px;border-radius:3px;
+  }
+
+  /* reviews */
+  .reviews{background:var(--limestone)}
+  .rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .rev{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:30px 28px;min-width:0;display:flex;flex-direction:column}
+  .rev .stars{margin-bottom:16px}
+  .rev blockquote{margin:0;font-family:"Faustina",serif;font-size:1.14rem;line-height:1.48;color:var(--ink);flex:1}
+  .rev .who{margin-top:20px;padding-top:16px;border-top:1px solid var(--line);display:flex;align-items:center;gap:12px}
+  .rev-avatar{width:38px;height:38px;border-radius:50%;background:var(--slate);color:#fff;display:flex;align-items:center;justify-content:center;font-family:"Faustina",serif;font-weight:700;flex:0 0 auto}
+  .rev .who b{display:block;font-size:.95rem;color:var(--ink)}
+  .rev .who span{font-size:.78rem;color:var(--muted-2);letter-spacing:.03em}
+
+  /* service area */
+  .area-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .area-grid>div{min-width:0}
+  .area-list{list-style:none;margin:1.4rem 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 20px}
+  .area-list li{display:flex;align-items:center;gap:10px;font-weight:500;color:var(--walnut)}
+  .area-list li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);flex:0 0 auto}
+  .area-card{background:var(--ink);color:var(--on-dark);border-radius:8px;padding:38px 34px}
+  .area-card h3{color:#fff;font-size:1.5rem;margin-bottom:1.2rem}
+  .area-row{display:flex;gap:14px;padding:14px 0;border-top:1px solid rgba(233,225,211,.14)}
+  .area-row:first-of-type{border-top:0;padding-top:0}
+  .area-row svg{width:20px;height:20px;color:var(--gold);flex:0 0 auto;margin-top:3px}
+  .area-row .k{font-size:.72rem;text-transform:uppercase;letter-spacing:.12em;color:var(--on-dark-mut);font-weight:600}
+  .area-row .v{color:#fff;font-size:1.02rem}
+  .area-row .v a{color:#fff}
+  .area-card .btn{width:100%;margin-top:22px}
+
+  /* final cta */
+  .final{background:var(--slate);color:#fff;text-align:center}
+  .final h2{color:#fff}
+  .final p{color:rgba(255,255,255,.82);max-width:52ch;margin:1rem auto 0;font-size:1.1rem}
+  .final .phone-big{font-family:"Faustina",serif;font-weight:700;font-size:clamp(2.2rem,6vw,3.2rem);color:#fff;display:inline-block;margin:1.4rem 0 .3rem;letter-spacing:-.01em}
+  .final-cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:1.5rem}
+
+  /* footer */
+  footer.site{background:var(--ink-2);color:var(--on-dark-mut);padding-top:56px;padding-bottom:34px}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:34px;border-bottom:1px solid rgba(233,225,211,.12)}
+  .foot-grid>div{min-width:0}
+  .foot-brand{font-family:"Faustina",serif;font-weight:700;font-size:1.3rem;color:#fff;margin-bottom:.6rem}
+  .foot-grid p{font-size:.92rem;line-height:1.6;margin:0 0 .5rem}
+  .foot-grid a{color:var(--on-dark)}
+  .foot-h{font-size:.74rem;text-transform:uppercase;letter-spacing:.14em;color:var(--gold);font-weight:600;margin-bottom:1rem}
+  .foot-list{list-style:none;margin:0;padding:0}
+  .foot-list li{margin-bottom:.5rem;font-size:.92rem}
+  .foot-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:24px;font-size:.82rem}
+  .foot-bottom a{color:var(--on-dark);font-weight:600}
+  .demo-flag{margin-top:14px;font-size:.76rem;color:#7c7060;font-style:italic}
+
+  /* fade-in */
+  .fade{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+  .fade.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    .fade{opacity:1;transform:none;transition:none}
+    html{scroll-behavior:auto}
+  }
+
+  /* ---------- responsive ---------- */
+  @media (max-width:960px){
+    .hero-grid{grid-template-columns:1fr;gap:40px}
+    .hero-figure{order:-1}
+    .hero-figure img{max-height:400px}
+    .about-grid{grid-template-columns:1fr;gap:36px}
+    .about-fig{order:-1}
+    .area-grid{grid-template-columns:1fr;gap:36px}
+    .svc-grid{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:640px){
+    body{font-size:16px}
+    section{padding-top:58px;padding-bottom:58px}
+    .hero{padding-top:44px;padding-bottom:48px}
+    .strip-grid{grid-template-columns:1fr 1fr;gap:0}
+    .strip-grid>div{padding:18px 8px;border-left:1px solid rgba(233,225,211,.14)}
+    .strip-grid>div:nth-child(odd){border-left:0}
+    .strip-grid>div:nth-child(n+3){border-top:1px solid rgba(233,225,211,.14)}
+    .svc-grid{grid-template-columns:1fr}
+    .work-grid{grid-template-columns:1fr}
+    .rev-grid{grid-template-columns:1fr}
+    .area-list{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .hero-badge{left:0;bottom:0;position:relative;margin-top:16px;max-width:none}
+  }
+  @media (max-width:560px){
+    .brand-name{font-size:.98rem;line-height:1.2;max-width:11em}
+    .brand-sub{font-size:.64rem}
+    .header-phone{display:none}
+    .header-phone-link{display:inline-flex}
+    .mark{width:38px;height:38px;font-size:1rem}
+    .header-cta .btn{padding:.7rem 1rem;font-size:.92rem}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site">
+  <div class="wrap bar">
+    <div class="brand">
+      <div class="mark" aria-hidden="true">RC</div>
+      <div class="brand-txt">
+        <div class="brand-name">R.&nbsp;Carr Plumbing</div>
+        <div class="brand-sub">Safety Harbor, FL</div>
+      </div>
+    </div>
+    <div class="header-cta">
+      <div class="header-phone">
+        <span>Call or text</span>
+        <a href="tel:+17277251687">(727)&nbsp;725-1687</a>
+      </div>
+      <a class="btn btn-primary header-phone-link" href="tel:+17277251687" aria-label="Call R. Carr Plumbing at (727) 725-1687">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call
+      </a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="fade">
+      <p class="eyebrow">Safety Harbor · Clearwater · North Pinellas</p>
+      <h1>The plumber this town has trusted for <em>decades</em>.</h1>
+      <p class="hero-lead">Reliable, on time, and fairly priced — the kind of plumber families here keep calling back, year after year.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="tel:+17277251687">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call (727) 725-1687
+        </a>
+        <a class="btn btn-outline" href="sms:+17277251687">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          Text us
+        </a>
+      </div>
+      <div class="hero-rating">
+        <span class="stars" aria-hidden="true"></span>
+        <span class="rating-txt"><b>4.5</b> · 102 Google reviews</span>
+      </div>
+    </div>
+    <div class="hero-figure fade">
+      <img src="https://images.unsplash.com/photo-1553265381-674034b34554?w=1000&q=70&auto=format&fit=crop" width="1000" height="667" alt="Plumber's hands checking the flow at a bathroom faucet during a service call">
+      <div class="hero-badge">
+        <div class="yr">20<small>+ yrs</small></div>
+        <p>“I've been using this company for probably over 20 years.” — a Safety Harbor customer</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRUST STRIP ============ -->
+<div class="strip">
+  <div class="wrap strip-grid">
+    <div><div class="num">20<i>+</i></div><div class="lbl">Years customers keep calling back</div></div>
+    <div><div class="num">4.5<i>★</i></div><div class="lbl">Rated across 102 Google reviews</div></div>
+    <div><div class="num">3</div><div class="lbl">Communities served across North Pinellas</div></div>
+    <div><div class="num">Fair</div><div class="lbl">Honest, upfront pricing every visit</div></div>
+  </div>
+</div>
+
+<!-- ============ SERVICES ============ -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head fade">
+      <p class="eyebrow">What we handle</p>
+      <h2>Residential plumbing, done properly the first time</h2>
+      <p>From a dripping fixture to a leak buried under the slab, R. Carr Plumbing brings the kind of steady, experienced hands that come from decades on the job.</p>
+    </div>
+    <div class="svc-grid fade">
+      <div class="svc">
+        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4l-6 6a2 2 0 1 0 2.8 2.8l6-6a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.1-.4-.4-2.1z"/></svg></div>
+        <h3>Plumbing repairs</h3>
+        <p>Leaks, running toilets, worn valves, failing fixtures — the everyday repairs handled cleanly and correctly.</p>
+      </div>
+      <div class="svc">
+        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg></div>
+        <h3>Tough-diagnosis work</h3>
+        <p>The stubborn, ongoing problems other plumbers give up on — traced, understood, and finally solved.</p>
+      </div>
+      <div class="svc">
+        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M3 21V10l9-6 9 6v11"/><path d="M9 21v-6h6v6"/><path d="M12 14v3"/></svg></div>
+        <h3>Under-slab &amp; foundation leaks</h3>
+        <p>A pipe leaking beneath the foundation can't wait. We locate it and get it handled right away.</p>
+      </div>
+      <div class="svc">
+        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></div>
+        <h3>Water heaters &amp; fixtures</h3>
+        <p>Repairs and replacements for water heaters, faucets, and fixtures that hold up for the long run.</p>
+      </div>
+      <div class="svc">
+        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2-7 4 14 2-7h5"/></svg></div>
+        <h3>General residential service</h3>
+        <p>Your reliable go-to for whatever the house needs — the plumber you can build a decades-long relationship with.</p>
+      </div>
+      <div class="svc">
+        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1v22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+        <h3>Fair, upfront pricing</h3>
+        <p>Straight answers and honest rates — no upselling, no surprises when the bill comes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HERITAGE / ABOUT ============ -->
+<section style="background:var(--paper);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)">
+  <div class="wrap about-grid">
+    <div class="about-fig fade">
+      <img src="https://images.unsplash.com/photo-1454988501794-2992f706932e?w=900&q=70&auto=format&fit=crop" width="900" height="600" alt="Plumbing fittings and hand tools laid out on a well-used wooden workbench" loading="lazy">
+    </div>
+    <div class="about-copy fade">
+      <p class="eyebrow">Why people stay</p>
+      <h2>Trust that's earned one visit at a time</h2>
+      <p>There's a reason customers around Safety Harbor have kept the same number in their phone for over twenty years. R. Carr Plumbing shows up when it's promised, does the work right, and charges a fair price for it — every single time.</p>
+      <div class="quote-inline">
+        “Always reliable, always on time, professional and very fair priced.”
+        <cite>Robert V. · Google review</cite>
+      </div>
+      <p>That consistency is the whole business. No gimmicks, no pressure — just experienced plumbing you can count on, from the small jobs to the ones nobody else could figure out.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ URGENT BAND ============ -->
+<section class="band">
+  <div class="wrap">
+    <div class="band-inner fade">
+      <p class="eyebrow">When it can't wait</p>
+      <h2>A leak under your foundation needs handling — now</h2>
+      <p>Some problems can't sit until next week. When a pipe fails beneath the slab or water is going where it shouldn't, decades of experience turn a stressful emergency into a job that simply gets done. Diagnosed, explained, and resolved.</p>
+      <div class="band-cta">
+        <a class="btn btn-light" href="tel:+17277251687">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call (727) 725-1687
+        </a>
+        <a class="btn btn-ghost-dark" href="sms:+17277251687">Text us the details</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WORK GALLERY ============ -->
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head fade">
+      <p class="eyebrow">The kind of work we do</p>
+      <h2>From the fixture you see to the pipe you don't</h2>
+      <p class="work-note">Representative examples of our services. Real photos from R. Carr Plumbing jobs will replace these once the site goes live.</p>
+    </div>
+    <div class="work-grid fade">
+      <article class="work-card">
+        <figure>
+          <span class="placeholder-tag">Sample</span>
+          <img src="https://images.unsplash.com/photo-1562159937-194305937c6a?w=700&q=68&auto=format&fit=crop" width="700" height="525" alt="Brass shut-off valve and fittings on a copper supply line" loading="lazy">
+        </figure>
+        <figcaption>
+          <h3>Leaks &amp; valve repairs</h3>
+          <p>Finding and fixing the source — not just the symptom.</p>
+        </figcaption>
+      </article>
+      <article class="work-card">
+        <figure>
+          <span class="placeholder-tag">Sample</span>
+          <img src="https://images.unsplash.com/photo-1694827893591-af9b80361599?w=700&q=68&auto=format&fit=crop" width="700" height="525" alt="New copper water lines run cleanly inside a wall cavity" loading="lazy">
+        </figure>
+        <figcaption>
+          <h3>Repipes &amp; supply lines</h3>
+          <p>Clean, code-minded work behind the walls that lasts.</p>
+        </figcaption>
+      </article>
+      <article class="work-card">
+        <figure>
+          <span class="placeholder-tag">Sample</span>
+          <img src="https://images.unsplash.com/photo-1620653713380-7a34b773fef8?w=700&q=68&auto=format&fit=crop" width="700" height="525" alt="Plumber servicing the connections on a residential water heater" loading="lazy">
+        </figure>
+        <figcaption>
+          <h3>Water heaters &amp; service</h3>
+          <p>Repairs and replacements handled start to finish.</p>
+        </figcaption>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section class="reviews">
+  <div class="wrap">
+    <div class="sec-head center fade">
+      <p class="eyebrow center">In their words</p>
+      <h2>Neighbors who've trusted us for years</h2>
+      <p>A 4.5-star reputation built across 102 Google reviews.</p>
+    </div>
+    <div class="rev-grid fade">
+      <article class="rev">
+        <span class="stars" aria-hidden="true"></span>
+        <blockquote>“I have been using this company for probably over 20 years — always reliable, always on time, professional and very fair priced.”</blockquote>
+        <div class="who">
+          <div class="rev-avatar" aria-hidden="true">R</div>
+          <div><b>Robert V.</b><span>Google review · ★★★★★</span></div>
+        </div>
+      </article>
+      <article class="rev">
+        <span class="stars" aria-hidden="true"></span>
+        <blockquote>“Once again, outstanding 10-star service. Bob was outstanding diagnosing a difficult ongoing issue.”</blockquote>
+        <div class="who">
+          <div class="rev-avatar" aria-hidden="true">D</div>
+          <div><b>Don H.</b><span>Google review · ★★★★★</span></div>
+        </div>
+      </article>
+      <article class="rev">
+        <span class="stars" aria-hidden="true"></span>
+        <blockquote>“Top-notch company. We had a pipe leak under our foundation and it needed handling immediately — and they did.”</blockquote>
+        <div class="who">
+          <div class="rev-avatar" aria-hidden="true">V</div>
+          <div><b>Vinette S.</b><span>Google review · ★★★★★</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICE AREA ============ -->
+<section id="area">
+  <div class="wrap area-grid">
+    <div class="fade">
+      <p class="eyebrow">Where we work</p>
+      <h2>Based in Safety Harbor, serving North Pinellas</h2>
+      <p style="color:var(--muted);margin-top:1rem">A local plumber who knows these neighborhoods and the homes in them — because we've been working in them for a very long time.</p>
+      <ul class="area-list">
+        <li>Safety Harbor</li>
+        <li>Clearwater</li>
+        <li>Oldsmar</li>
+        <li>Palm Harbor</li>
+        <li>Dunedin</li>
+        <li>North Pinellas</li>
+      </ul>
+    </div>
+    <div class="area-card fade">
+      <h3>Reach R. Carr Plumbing</h3>
+      <div class="area-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <div><div class="k">Call or text</div><div class="v"><a href="tel:+17277251687">(727) 725-1687</a></div></div>
+      </div>
+      <div class="area-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <div><div class="k">Location</div><div class="v">250 9th Ave N, Safety Harbor, FL 34695</div></div>
+      </div>
+      <div class="area-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg>
+        <div><div class="k">What we do</div><div class="v">Residential plumbing repairs &amp; service</div></div>
+      </div>
+      <a class="btn btn-primary" href="tel:+17277251687" style="background:var(--gold);border-color:var(--gold)">Call now</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="final">
+  <div class="wrap">
+    <div class="fade">
+      <h2>Need a plumber you can count on?</h2>
+      <p>Give R. Carr Plumbing a call or a text. The same reliable service Safety Harbor has trusted for decades.</p>
+      <a class="phone-big" href="tel:+17277251687">(727) 725-1687</a>
+      <div class="final-cta">
+        <a class="btn btn-light" href="tel:+17277251687">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call now
+        </a>
+        <a class="btn btn-ghost-dark" href="sms:+17277251687" style="border-color:rgba(255,255,255,.5);color:#fff">Send a text</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">R. Carr, Inc. Plumbing</div>
+        <p>The reliable, fairly priced plumber Safety Harbor and North Pinellas have trusted for decades.</p>
+        <p>250 9th Ave N, Safety Harbor, FL 34695</p>
+        <p><a href="tel:+17277251687">(727) 725-1687</a> · <a href="sms:+17277251687">Text us</a></p>
+      </div>
+      <div>
+        <div class="foot-h">Services</div>
+        <ul class="foot-list">
+          <li>Plumbing repairs</li>
+          <li>Tough-diagnosis work</li>
+          <li>Under-slab &amp; foundation leaks</li>
+          <li>Water heaters &amp; fixtures</li>
+          <li>General residential service</li>
+        </ul>
+      </div>
+      <div>
+        <div class="foot-h">Service area</div>
+        <ul class="foot-list">
+          <li>Safety Harbor</li>
+          <li>Clearwater</li>
+          <li>Oldsmar &amp; Palm Harbor</li>
+          <li>Dunedin</li>
+          <li>North Pinellas County</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>© <span id="yr">2026</span> R. Carr, Inc. Plumbing · Safety Harbor, FL</div>
+      <div>Website by <a href="https://wilsoninnovations.net" target="_blank" rel="noopener">Wilson Innovations</a></div>
+    </div>
+    <p class="demo-flag">Demo preview built for R. Carr Plumbing. Photos shown are stock placeholders and will be replaced with real job photos before launch.</p>
+  </div>
+</footer>
+
+<!-- ============ JSON-LD ============ -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Plumber",
+  "name":"R. Carr, Inc. Plumbing",
+  "image":"https://images.unsplash.com/photo-1553265381-674034b34554?w=1200&q=70&auto=format&fit=crop",
+  "url":"https://wilsonramstead.github.io/r-carr-plumbing/",
+  "telephone":"+17277251687",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"250 9th Ave N",
+    "addressLocality":"Safety Harbor",
+    "addressRegion":"FL",
+    "postalCode":"34695",
+    "addressCountry":"US"
+  },
+  "areaServed":["Safety Harbor, FL","Clearwater, FL","Oldsmar, FL","Palm Harbor, FL","Dunedin, FL","North Pinellas County, FL"],
+  "description":"Residential plumbing repairs and service in Safety Harbor and North Pinellas — reliable, on time, and fairly priced for decades.",
+  "aggregateRating":{
+    "@type":"AggregateRating",
+    "ratingValue":"4.5",
+    "reviewCount":"102"
+  }
+}
+</script>
+
+<script>
+  // year
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // star rendering (4.5)
+  (function(){
+    var FULL='<svg viewBox="0 0 24 24" fill="#a8792f" stroke="none"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.8 5.9 21.4l1.4-6.8L2.2 9.9l6.9-.8L12 2z"/></svg>';
+    var HALF='<svg viewBox="0 0 24 24"><defs><linearGradient id="hf"><stop offset="50%" stop-color="#a8792f"/><stop offset="50%" stop-color="#d9cdb8"/></linearGradient></defs><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.8 5.9 21.4l1.4-6.8L2.2 9.9l6.9-.8L12 2z" fill="url(#hf)"/></svg>';
+    var EMPTY='<svg viewBox="0 0 24 24" fill="#d9cdb8" stroke="none"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.8 5.9 21.4l1.4-6.8L2.2 9.9l6.9-.8L12 2z"/></svg>';
+    document.querySelectorAll('.stars').forEach(function(el){
+      var five = el.closest('.rev'); // review cards get full 5 stars
+      el.innerHTML = five ? FULL+FULL+FULL+FULL+FULL : FULL+FULL+FULL+FULL+HALF;
+    });
+  })();
+
+  // fade-ins
+  (function(){
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var els = document.querySelectorAll('.fade');
+    if(reduce || !('IntersectionObserver' in window)){
+      els.forEach(function(e){e.classList.add('in')});
+      return;
+    }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
+      });
+    },{threshold:.12,rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(e){io.observe(e)});
+  })();
+</script>
+
+</body>
+</html>
